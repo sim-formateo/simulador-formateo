@@ -32,15 +32,9 @@ El hub es la forma facil de usar el simulador: crea, enciende, detiene y renueva
 
 La variante **Practica BIOS** arranca la maquina sin instalacion automatica: te recibe el gestor de arranque y haces todo el proceso a mano, como en una PC real (particionar, formatear, instalar). Se elige al crear el codespace o desde el hub.
 
-## Agente del hub (scripts/agente-hub.sh)
+## Conexion automatica con el hub
 
-Cada codespace creado con este repositorio arranca un pequeno agente que:
-
-1. Abre un tunel gratuito (pinggy) hacia el visor de la maquina virtual.
-2. Lo registra en el hub para que el boton "Ver aqui" funcione.
-3. Renueva el tunel solo cada 45 minutos, sin que tengas que tocar nada.
-
-No guarda contrasenas ni llaves: se identifica con el nombre aleatorio del codespace.
+Cuando una sesion esta encendida, el hub habilita el acceso a su pantalla solo por la conexion privada del panel: no hay tuneles externos ni pasos extra. "Ver aqui" y "Abrir pantalla" funcionan solos, sin pantallas de aviso de terceros y sin caducidad de enlace.
 
 ## ISOs propias (opcional)
 
