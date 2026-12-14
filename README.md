@@ -21,9 +21,22 @@ El hub es la forma facil de usar el simulador: crea, enciende, detiene y renueva
 - Tiempo restante: cada sesion muestra cuantos minutos le quedan a su pantalla compartida.
 - Corte de seguridad: el hub bloquea sesiones nuevas antes de agotar la cuota gratuita mensual (120 horas-nucleo; el hub se detiene con 10 de margen y maximo 2 sesiones a la vez).
 
+## Abrir el simulador desde otra cuenta de GitHub
+
+El repo es publico, asi que cualquier cuenta de GitHub puede abrir un codespace de aqui, sin fork y sin pedir permisos a nadie. Siempre toma el codigo de `main` tal como este en ese momento: no hay nada que copiar ni configurar a mano.
+
+1. Entra a https://codespaces.new/sim-formateo/simulador-formateo (o abre el repo y usa el boton verde **Code** > pestana **Codespaces**).
+2. Si te pregunta configuracion, elige la edicion que quieras practicar. Si no eliges, abre Windows 11 Pro.
+3. Espera a que se arme. La descarga e instalacion de Windows corre sola en la terminal.
+4. Cuando termine, la pantalla de la maquina se abre sola en el puerto **8006**. Si no se abre, ve a la pestana **PORTS**, busca el **8006** y toca el icono del mundo.
+
+Maquina: GitHub asigna por omision 2 nucleos, 8 GB de RAM y 32 GB de disco, y con eso alcanza. Si quieres que Windows vaya mas fluido, elige 4 nucleos al crearlo; la cuota se cobra por nucleo, asi que 4 nucleos gastan el doble de horas.
+
+El hub solo ve los codespaces de la cuenta con la que fue creado. Uno abierto desde otra cuenta se usa directo en GitHub, en la pestana **PORTS**; no aparece en el panel.
+
 ## Como usarlo (directo desde GitHub, sin hub)
 
-1. Arriba de la lista de archivos, toca el boton verde **Code**, pestana **Codespaces**, y luego **Create codespace on main** (si te pregunta configuracion, elige la edicion de Windows que quieras practicar).
+1. Entra a https://codespaces.new/sim-formateo/simulador-formateo, o toca el boton verde **Code**, pestana **Codespaces**, y luego **Create codespace on main** (si te pregunta configuracion, elige la edicion de Windows que quieras practicar).
 2. Espera a que se arme el espacio de trabajo. La primera vez, Windows se descarga e instala completamente solo: toma entre 15 y 30 minutos. Puedes ver el avance en la terminal.
 3. Cuando la terminal deje de avanzar, abre la pestana **PORTS**, busca el puerto **8006** y toca el icono del mundo (abrir en el navegador). Ahi veras la pantalla de la maquina virtual y podras usarla con el mouse y el teclado.
 4. Usuario de Windows: `Docker`. Contrasena: `admin`.
