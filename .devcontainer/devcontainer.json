@@ -10,7 +10,7 @@
   "portsAttributes": {
     "8006": {
       "label": "Ver la maquina virtual",
-      "onAutoForward": "notify"
+      "onAutoForward": "openBrowser"
     }
   },
   "otherPortsAttributes": {
