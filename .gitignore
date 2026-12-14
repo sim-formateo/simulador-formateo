@@ -1,0 +1,9 @@
+# Disco de la maquina virtual: lo crea el contenedor dentro del codespace y
+# puede pesar decenas de GB. Nunca se sube al repo.
+.devcontainer/windows/
+
+# ISOs descargados a mano (no se guardan en el repo).
+*.iso
+*.iso.part
+*.vhd
+*.vhdx
